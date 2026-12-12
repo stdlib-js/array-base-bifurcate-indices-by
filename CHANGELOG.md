@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-12)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`092c26e`](https://github.com/stdlib-js/stdlib/commit/092c26e78e05a78be60e0fa6ee58f3421f497705) - **refactor:** align and simplify `array` TypeScript declarations [(#12366)](https://github.com/stdlib-js/stdlib/pull/12366) _(by Philipp Burckhardt)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Philipp Burckhardt
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-08)
